@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="www.linkedin.com/in/isobel-bloomer-53167032b>">
-    <img src="assets/linkedin.svg" alt="LinkedIn" width="140"/>
+  <a href="https://www.linkedin.com/in/isobel-bloomer-53167032b">
+    <img src="./assets/linkedin.svg" alt="LinkedIn" width="140"/>
   </a>
 </p>
 
