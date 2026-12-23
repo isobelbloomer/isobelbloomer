@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800" height="60"
+     viewBox="0 0 800 60">
+
+  <style>
+    .typing {
+      animation: type 10s steps(30, end) infinite;
+    }
+
+    .cursor {
+      animation: type 10s steps(30, end) infinite,
+                 blink 0.8s step-end infinite;
+    }
+
+    @keyframes type {
+      0%   { transform: translateX(0); }
+      40%  { transform: translateX(432px); }
+      75%  { transform: translateX(432px); }
+      100% { transform: translateX(0); }
+    }
+
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="typing-area">
+      <rect class="typing"
+            x="-248" y="0"
+            width="432" height="60"/>
+    </clipPath>
+  </defs>
+
+  <text x="184" y="36"
+        font-family="Menlo, Consolas, monospace"
+        font-size="24"
+        textLength="432"
+        lengthAdjust="spacingAndGlyphs"
+        fill="#8ED8F8"
+        clip-path="url(#typing-area)">Building. Learning. Iterating.</text>
+
+  <rect class="cursor"
+        x="184" y="39"
+        width="13" height="2"
+        fill="#EF96CC"/>
+
+</svg>
